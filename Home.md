@@ -49,5 +49,9 @@ Sensors Required :
 2. Temperature 
 3. Blood pressure
 4. Raspberry Pi B+
+5. Raspberry Pi Sensors – Wireless  / Bluetooth
+
 
 Software required for Cloud and communication mechanism.
+
+
