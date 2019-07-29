@@ -54,4 +54,9 @@ Sensors Required :
 
 Software required for Cloud and communication mechanism.
 
+Raspberry PI connection with Pulse sensor
+
+
+
+
 
