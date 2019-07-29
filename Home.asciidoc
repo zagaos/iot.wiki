@@ -56,4 +56,5 @@ Software required for Cloud and communication mechanism.
 
 Raspberry PI connection with Pulse sensor
 
+image::screenshot_610.png[pulse sensor connection diagram]
 
