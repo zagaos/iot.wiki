@@ -7,4 +7,5 @@
 
 * [ESP8266](https://averagemaker.com/2018/04/how-to-set-up-wifi-on-a-wemos.html)
 
+[Technical detail : ]( https://docs.micropython.org/en/latest/esp8266/tutorial/intro.html)
 
